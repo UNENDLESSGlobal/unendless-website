@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   category: "Technology",
   classification: "Technology, Artificial Intelligence",
   verification: {
-    google: "e658be14549c1578",
+    google: "LIFzM9s30I0f_EJJYts3Eptta8kyEXYLLutLBxVJ4-g",
   },
   openGraph: {
     title: "UNENDLESS | Deep-Tech Incubator & Holding Company",
