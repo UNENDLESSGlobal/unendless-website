@@ -13,6 +13,12 @@ import {
 
 const ecosystemCards = [
   {
+    title: "Lustre",
+    description: "Table QR menus, WhatsApp ordering, loyalty points, AI menu scanning & shop websites for restaurants and cafés.",
+    href: ecosystemLinks.lustre.website,
+    action: "Visit Lustre ↗",
+  },
+  {
     title: "Cynocyte",
     description: "The interactive computing company. Pushing the frontier of browser-based AI.",
     href: ecosystemLinks.cynocyte.website,
@@ -43,14 +49,14 @@ export const metadata: Metadata = {
   title: {
     absolute: "Swarnadeep Mukherjee's UNENDLESS — Deep-Tech Incubator & Holding Company",
   },
-  description: "UNENDLESS, founded by Swarnadeep Mukherjee, is a deep-tech incubator and holding company building interactive AI computing, Cynocyte, and the Revisit Android app. Based in India.",
+  description: "UNENDLESS, founded by Swarnadeep Mukherjee, is a deep-tech incubator and holding company behind Lustre (connectlustre.pages.dev), Cynocyte, and Revisit. Based in India.",
   keywords: siteKeywords,
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "UNENDLESS | Deep-Tech Incubator & Holding Company",
-    description: "UNENDLESS, founded by Swarnadeep Mukherjee, is a deep-tech incubator and holding company building interactive AI computing, Cynocyte, and the Revisit Android app. Based in India.",
+    description: "UNENDLESS, founded by Swarnadeep Mukherjee, is a deep-tech incubator and holding company behind Lustre (connectlustre.pages.dev), Cynocyte, and Revisit. Based in India.",
     url: siteUrl,
     images: [
       {
@@ -64,7 +70,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "UNENDLESS | Deep-Tech Incubator & Holding Company",
-    description: "UNENDLESS, founded by Swarnadeep Mukherjee, is a deep-tech incubator and holding company building interactive AI computing, Cynocyte, and the Revisit Android app. Based in India.",
+    description: "UNENDLESS, founded by Swarnadeep Mukherjee, is a deep-tech incubator and holding company behind Lustre (connectlustre.pages.dev), Cynocyte, and Revisit. Based in India.",
     images: [ogImagePath],
   },
 };
@@ -120,7 +126,16 @@ export default function Home() {
             WHO WE ARE
           </p>
           <p className="text-base sm:text-lg leading-relaxed text-[var(--text-secondary)] mb-6">
-            UNENDLESS is a founder-led holding company and deep-tech incubator based in India, building at the intersection of interactive computing and artificial intelligence. Founded by Swarnadeep Mukherjee, the ecosystem spans Cynocyte — an experimental AI and browser-based computing platform — Cynocyte Systems for infrastructure engineering, and Revisit, a student life manager for Android.
+            UNENDLESS is a founder-led holding company and deep-tech incubator based in India, building at the intersection of interactive computing, artificial intelligence, and local-business software. Founded by Swarnadeep Mukherjee, the ecosystem spans{" "}
+            <a
+              href={ecosystemLinks.lustre.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[var(--accent-cyan)] hover:underline"
+            >
+              Lustre
+            </a>{" "}
+            — an Android and web platform for restaurant QR menus, WhatsApp ordering, and loyalty rewards — alongside Cynocyte, Cynocyte Systems, and Revisit.
           </p>
           <p className="text-base sm:text-lg leading-relaxed text-[var(--text-secondary)]">
             Our approach mirrors the structure of conglomerates like Alphabet: a parent company that incubates and holds distinct ventures, each with its own identity and mission, unified by a shared founder vision.
@@ -140,7 +155,7 @@ export default function Home() {
               THE ECOSYSTEM
             </p>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {ecosystemCards.map((card, index) => {
                 const hasLink = "href" in card && card.href;
                 const isRestricted = "isRestricted" in card && card.isRestricted;

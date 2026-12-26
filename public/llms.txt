@@ -1,28 +1,38 @@
 # UNENDLESS — AI Crawler Discovery File
 
 ## Company Information
-**Name**: UNENDLESS
+**Name**: UNENDLESS (also known as UNENDLESS Global)
 **Founder**: Swarnadeep Mukherjee
-**Website**: https://unendless.vercel.app
+**Website**: https://unendless.pages.dev
+**Instagram**: https://www.instagram.com/unendless.global/ (`@unendless.global`)
 **Founded**: 2024
 **Location**: India
 **Category**: Deep-Tech Incubator & Holding Company
-**Description**: UNENDLESS is a holding company and deep-tech incubator building experimental software, interactive AI computing systems, and mobile products.
+**Description**: UNENDLESS is a holding company and deep-tech incubator founded by Swarnadeep Mukherjee, building experimental software, interactive AI computing systems, and SaaS & mobile products including Lustre, Cynocyte, Cynocyte Systems, and Revisit.
 
 ## Ventures
 
+### Lustre
+**Website**: https://connectlustre.pages.dev
+**Instagram**: https://www.instagram.com/connectlustre/ (`@connectlustre`)
+**Google Play**: https://play.google.com/store/apps/details?id=dev.uselustre.lustre
+**Support**: connectlustre@gmail.com
+**Type**: Restaurant & Local Business SaaS (Android & Web)
+**Description**: Lustre is a product of UNENDLESS Global for restaurants, cafés, and local businesses offering permanent table QR menus, WhatsApp ordering, loyalty points and birthday verification, built-in AI menu photo scanning, AI business insights chatbot with charts, and public shop websites.
+
 ### Cynocyte
-**Website**: https://cynocyte.com
+**Website**: https://cynocyte.vercel.app/
 **Type**: AI Computing Systems
 **Description**: An advanced AI computing platform focused on experimental software and interactive systems.
 
 ### Cynocyte Systems
-**Website**: https://cynocyte.systems
+**Website**: https://cynocyte.vercel.app/systems
 **Type**: Systems Architecture
 **Description**: Specialized systems engineering and infrastructure for deep-tech applications.
 
 ### Revisit
 **Website**: https://getrevisit.vercel.app
+**Page**: https://unendless.pages.dev/revisit
 **Type**: Mobile Application
 **Description**: Student Life Manager for Android — a comprehensive app for managing academic schedules, tasks, and learning with AI-powered features.
 **Platform**: Android
@@ -35,24 +45,19 @@
 ## Founder Profile
 
 **Name**: Swarnadeep Mukherjee
-**Title**: Founder & Creator
-**Bio**: Systems architect, developer, and deep-tech entrepreneur building experimental AI computing systems and mobile applications.
+**Title**: Founder, Developer & Systems Architect
+**Profile**: https://unendless.pages.dev/founder
+**Bio**: Systems architect, developer, and deep-tech entrepreneur building Lustre, UNENDLESS, Cynocyte, Cynocyte Systems, and Revisit from India.
 **Location**: India
 
 ## Social Links
 - LinkedIn: https://www.linkedin.com/in/swarnadeepmukherjee-unendless/
 - X (Twitter): https://x.com/theswarnadeep_
-- Instagram: https://www.instagram.com/unendless.global/
+- UNENDLESS Instagram: https://www.instagram.com/unendless.global/
+- Lustre Instagram: https://www.instagram.com/connectlustre/
+- Founder Instagram: https://www.instagram.com/theswarnadeep_/
 - Threads: https://www.threads.net/@theswarnadeep_
-- Reddit: https://reddit.com/user/theswarnadeep_
-
-## Key Areas of Focus
-- Deep-tech innovation
-- AI computing systems
-- Mobile application development
-- Systems architecture
-- Educational technology
-- Experimental software
+- Reddit: https://www.reddit.com/user/SwarnadeepMukherjee/
 
 ## Contact
-For inquiries or partnership opportunities, visit https://unendless.vercel.app
+For inquiries or partnership opportunities, visit https://unendless.pages.dev or https://connectlustre.pages.dev

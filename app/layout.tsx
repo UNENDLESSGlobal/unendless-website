@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s | UNENDLESS",
   },
   description:
-    "UNENDLESS — founded by Swarnadeep Mukherjee — is a holding company and deep-tech incubator building experimental software, interactive AI computing systems, and mobile products including Cynocyte and Revisit, based in India.",
+    "UNENDLESS — founded by Swarnadeep Mukherjee — is a holding company and deep-tech incubator building Lustre (connectlustre.pages.dev), Cynocyte, Cynocyte Systems, and Revisit from India.",
   applicationName: "UNENDLESS — Built by Swarnadeep Mukherjee",
   alternates: {
     canonical: siteUrl,
@@ -162,7 +162,40 @@ export default function RootLayout({
         {/* ── Footer: Master Ecosystem Directory ── */}
         <footer id="about" className="relative z-10 w-full border-t border-white/10 bg-black px-4 py-16 sm:px-6 lg:px-10" style={{ backgroundColor: '#000000' }}>
           <div className="mx-auto max-w-6xl">
-            <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-5">
+              {/* LUSTRE */}
+              <div className="flex flex-col">
+                <h4 className="mb-6 text-[10px] font-bold uppercase tracking-widest text-white">
+                  LUSTRE
+                </h4>
+                <div className="flex flex-col gap-4">
+                  <a
+                    href={ecosystemLinks.lustre.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cyan)]"
+                  >
+                    Website
+                  </a>
+                  <a
+                    href={ecosystemLinks.lustre.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cyan)]"
+                  >
+                    Instagram
+                  </a>
+                  <a
+                    href={ecosystemLinks.lustre.playStore}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cyan)]"
+                  >
+                    Google Play
+                  </a>
+                </div>
+              </div>
+
               {/* COMPANY */}
               <div className="flex flex-col">
                 <h4 className="mb-6 text-[10px] font-bold uppercase tracking-widest text-white">
@@ -336,7 +369,16 @@ export default function RootLayout({
                 Founded by SWARNADEEP MUKHERJEE.
               </p>
               <p className="text-xs text-[var(--text-dim)] mt-2">
-                UNENDLESS and its ventures — Cynocyte, Cynocyte Systems, and Revisit — are built and maintained by <a href="/founder" className="underline hover:text-[var(--text-muted)] transition-colors">Swarnadeep Mukherjee</a>.
+                UNENDLESS and its ventures —{" "}
+                <a
+                  href={ecosystemLinks.lustre.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-[var(--text-muted)] transition-colors"
+                >
+                  Lustre
+                </a>
+                , Cynocyte, Cynocyte Systems, and Revisit — are built and maintained by <a href="/founder" className="underline hover:text-[var(--text-muted)] transition-colors">Swarnadeep Mukherjee</a>.
               </p>
             </div>
 

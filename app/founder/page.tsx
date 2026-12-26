@@ -55,6 +55,11 @@ export const metadata: Metadata = {
 
 const ecosystemItems = [
   {
+    title: "Lustre",
+    description: "Restaurant & café QR menus, WhatsApp ordering, loyalty rewards, and AI tools",
+    href: ecosystemLinks.lustre.website,
+  },
+  {
     title: "UNENDLESS",
     description: "Parent holding company and deep-tech incubator",
     href: ecosystemLinks.unendless.website,
@@ -86,7 +91,7 @@ export default function FounderPage() {
     mainEntityOfPage: founderPageUrl,
     jobTitle: "Founder, Developer, and Systems Architect",
     description:
-      "Swarnadeep Mukherjee is the founder, developer, and systems architect behind the UNENDLESS ecosystem. He builds experimental software, interactive AI platforms, and mobile applications including Revisit, a student life manager for Android.",
+      "Swarnadeep Mukherjee is the founder, developer, and systems architect behind the UNENDLESS ecosystem, including Lustre, Cynocyte, Cynocyte Systems, and Revisit.",
     nationality: { "@type": "Country", name: "India" },
     knowsAbout: [
       "Flutter development",

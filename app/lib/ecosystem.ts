@@ -1,5 +1,5 @@
 export const siteName = "UNENDLESS";
-export const siteUrl = "https://unendless.vercel.app";
+export const siteUrl = "https://unendless.pages.dev";
 export const founderPageUrl = `${siteUrl}/founder`;
 export const siteDescription =
   "UNENDLESS is a holding company and deep-tech incubator building experimental software, interactive computing systems, and founder-led digital infrastructure.";
@@ -96,6 +96,12 @@ export const ecosystemLinks = {
     threads: "https://www.threads.net/@theswarnadeep_",
     x: "https://x.com/theswarnadeep_",
   },
+  lustre: {
+    email: "connectlustre@gmail.com",
+    instagram: "https://www.instagram.com/connectlustre/",
+    playStore: "https://play.google.com/store/apps/details?id=dev.uselustre.lustre",
+    website: "https://connectlustre.pages.dev",
+  },
   unendless: {
     instagram: "https://www.instagram.com/unendless.global/",
     website: siteUrl,
@@ -118,6 +124,16 @@ export const founderSocialLinks: ExternalLink[] = [
 ];
 
 export const footerDirectory: DirectorySection[] = [
+  {
+    title: "Lustre",
+    description: "Restaurant QR menus, ordering & loyalty",
+    website: ecosystemLinks.lustre.website,
+    links: [
+      { label: "Website", href: ecosystemLinks.lustre.website },
+      { label: "Instagram", href: ecosystemLinks.lustre.instagram },
+      { label: "Google Play", href: ecosystemLinks.lustre.playStore },
+    ],
+  },
   {
     title: "UNENDLESS",
     description: "Parent company",
@@ -167,6 +183,10 @@ export const footerDirectory: DirectorySection[] = [
 
 export const siteKeywords = [
   "UNENDLESS",
+  "UNENDLESS Global",
+  "Lustre",
+  "Connect Lustre",
+  "Lustre app",
   "Swarnadeep Mukherjee",
   "deep-tech incubator India",
   "holding company India",
@@ -190,6 +210,8 @@ const schemaIds = {
   cynocyte: `${ecosystemLinks.cynocyte.website}#organization`,
   cynocyteSystems: `${ecosystemLinks.cynocyteSystems.website}#organization`,
   founder: `${siteUrl}/#founder`,
+  lustre: `${ecosystemLinks.lustre.website}/#organization`,
+  lustreApp: `${ecosystemLinks.lustre.website}/#lustre-app`,
   revisit: `${siteUrl}/#revisit`,
   unendless: `${siteUrl}/#organization`,
 } as const;
@@ -273,14 +295,67 @@ const revisitSchema: SoftwareApplicationSchema = {
   ],
 };
 
+const lustreSchema: OrganizationSchema = {
+  "@id": schemaIds.lustre,
+  "@type": "Organization",
+  name: "Lustre",
+  url: ecosystemLinks.lustre.website,
+  description:
+    "Lustre is a UNENDLESS Global venture providing table QR menus, WhatsApp ordering, loyalty points, AI menu scanning, AI business insights, and public shop websites for restaurants, cafés, and local businesses.",
+  sameAs: [
+    ecosystemLinks.lustre.instagram,
+    ecosystemLinks.lustre.playStore,
+    ecosystemLinks.unendless.website,
+  ],
+  founder: { "@id": schemaIds.founder },
+  parentOrganization: { "@id": schemaIds.unendless },
+  owns: [{ "@id": schemaIds.lustreApp }],
+};
+
+const lustreAppSchema: SoftwareApplicationSchema = {
+  "@id": schemaIds.lustreApp,
+  "@type": ["MobileApplication", "SoftwareApplication"],
+  name: "Lustre",
+  applicationCategory: "BusinessApplication",
+  operatingSystem: "Android, Web",
+  description:
+    "Lustre lets restaurants, cafés, and local shops manage permanent table QR menus, WhatsApp ordering, loyalty points and birthday verification, AI menu photo scanning, business insights with charts, and a public shop website.",
+  creator: { "@id": schemaIds.unendless },
+  featureList: [
+    "Permanent Table QR codes & print-ready table tents",
+    "Direct WhatsApp ordering with server-calculated totals",
+    "Loyalty points & birthday offer verification",
+    "Built-in AI Menu Photo Scanner & Insights Chatbot",
+    "Public shop website & Google Drive backup",
+  ],
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Lustre Free Trial",
+      price: "0",
+      priceCurrency: "INR",
+      availability: "https://schema.org/InStock",
+      description: "30-day free trial with full features for up to 3 shops.",
+    },
+    {
+      "@type": "Offer",
+      name: "Lustre Monthly Plan",
+      price: "499",
+      priceCurrency: "INR",
+      availability: "https://schema.org/InStock",
+      description: "30 days full access including built-in AI features.",
+    },
+  ],
+};
+
 export const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://unendless.vercel.app/#website",
+  "@id": `${siteUrl}/#website`,
   url: siteUrl,
   name: "UNENDLESS",
   description:
-    "UNENDLESS is a holding company and deep-tech incubator founded by Swarnadeep Mukherjee, building interactive computing, AI platforms, and software products from India.",
+    "UNENDLESS is a holding company and deep-tech incubator founded by Swarnadeep Mukherjee, building Lustre, Cynocyte, Cynocyte Systems, and Revisit from India.",
   publisher: { "@id": schemaIds.unendless },
   inLanguage: "en-US",
 };
@@ -294,14 +369,23 @@ export const unendlessKnowledgeGraph: KnowledgeGraphSchema = {
       name: "UNENDLESS",
       url: ecosystemLinks.unendless.website,
       description:
-        "UNENDLESS is a holding company and deep-tech incubator focused on interactive computing, software products, and connected digital infrastructure.",
+        "UNENDLESS (UNENDLESS Global) is a holding company and deep-tech incubator focused on interactive computing, SaaS products like Lustre, and connected digital infrastructure.",
       foundingDate: "2024",
-      sameAs: [ecosystemLinks.unendless.instagram],
+      sameAs: [
+        ecosystemLinks.unendless.instagram,
+        ecosystemLinks.lustre.website,
+        ecosystemLinks.founder.linkedin,
+      ],
       founder: { "@id": schemaIds.founder },
-      subOrganization: [{ "@id": schemaIds.cynocyte }],
-      owns: [{ "@id": schemaIds.revisit }],
+      subOrganization: [
+        { "@id": schemaIds.lustre },
+        { "@id": schemaIds.cynocyte },
+      ],
+      owns: [{ "@id": schemaIds.lustreApp }, { "@id": schemaIds.revisit }],
     },
     founderPersonSchema,
+    lustreSchema,
+    lustreAppSchema,
     cynocyteSchema,
     cynocyteSystemsSchema,
     revisitSchema,
