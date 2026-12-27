@@ -226,30 +226,6 @@ export default function RootLayout({
                   >
                     Instagram
                   </a>
-                  <a
-                    href="https://peerlist.io/unendless"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cyan)]"
-                  >
-                    Peerlist
-                  </a>
-                  <a
-                    href="https://unendless.hashnode.dev/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cyan)]"
-                  >
-                    Hashnode
-                  </a>
-                  <a
-                    href="https://dev.to/unendless/how-i-built-lustre-zero-commission-qr-menus-whatsapp-ordering-ai-menu-scanning-for-local-cafes-2jnm"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cyan)]"
-                  >
-                    DEV.to
-                  </a>
                 </div>
               </div>
 
