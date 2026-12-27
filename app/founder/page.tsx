@@ -11,27 +11,30 @@ import {
 } from "../lib/ecosystem";
 
 export const metadata: Metadata = {
-  title: "Swarnadeep Mukherjee — Founder of UNENDLESS | Developer & Systems Architect",
+  title: "Swarnadeep Mukherjee — Founder of UNENDLESS & Lustre | Kolkata, India",
   description:
-    "Swarnadeep Mukherjee is the founder, developer, and systems architect behind UNENDLESS, Cynocyte, Cynocyte Systems, and Revisit. Building the future of interactive computing and AI from India.",
+    "Swarnadeep Mukherjee (Kolkata, India) is the founder, developer, and systems architect behind UNENDLESS Global, Lustre (connectlustre.pages.dev), Cynocyte, Cynocyte Systems, and Revisit.",
   alternates: {
     canonical: founderPageUrl,
   },
   keywords: [
     "Swarnadeep Mukherjee",
+    "Swarnadeep Mukherjee Kolkata",
+    "Swarnadeep Mukherjee Lustre",
+    "Lustre founder",
     "UNENDLESS founder",
     "Cynocyte founder",
+    "Revisit app developer",
     "indie developer India",
     "interactive computing India",
     "deep tech founder India",
-    "Revisit app developer",
     "Flutter developer India",
     "AI app developer India",
   ],
   openGraph: {
-    title: "Swarnadeep Mukherjee — Founder of UNENDLESS",
+    title: "Swarnadeep Mukherjee — Founder of UNENDLESS & Lustre",
     description:
-      "Founder and systems architect behind UNENDLESS, Cynocyte, and Revisit. Building interactive computing and AI platforms from India.",
+      "Founder and systems architect behind UNENDLESS Global, Lustre (QR menus, WhatsApp ordering & loyalty), Cynocyte, and Revisit from Kolkata, India.",
     url: founderPageUrl,
     type: "profile",
     images: [
@@ -39,15 +42,15 @@ export const metadata: Metadata = {
         url: ogImagePath,
         width: 1200,
         height: 630,
-        alt: "Swarnadeep Mukherjee - UNENDLESS Founder",
+        alt: "Swarnadeep Mukherjee - UNENDLESS & Lustre Founder",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Swarnadeep Mukherjee — Founder of UNENDLESS",
+    title: "Swarnadeep Mukherjee — Founder of UNENDLESS & Lustre",
     description:
-      "Founder and systems architect behind UNENDLESS, Cynocyte, and Revisit. Building interactive computing and AI platforms from India.",
+      "Founder and systems architect behind UNENDLESS Global, Lustre (connectlustre.pages.dev), Cynocyte, and Revisit from Kolkata, India.",
     images: [ogImagePath],
     creator: "@theswarnadeep_",
   },
@@ -94,11 +97,13 @@ export default function FounderPage() {
       "Swarnadeep Mukherjee is the founder, developer, and systems architect behind the UNENDLESS ecosystem, including Lustre, Cynocyte, Cynocyte Systems, and Revisit.",
     nationality: { "@type": "Country", name: "India" },
     knowsAbout: [
+      "Lustre",
+      "Restaurant QR menu software",
+      "WhatsApp ordering systems",
       "Flutter development",
       "Artificial Intelligence",
       "Interactive Computing",
       "Android app development",
-      "Groq API",
       "Software architecture",
       "Deep tech",
       "Mobile applications",
@@ -116,6 +121,11 @@ export default function FounderPage() {
       ecosystemLinks.founder.instagram,
       ecosystemLinks.founder.threads,
       ecosystemLinks.founder.reddit,
+      "https://about.me/swarnadeepmukherjee",
+      "https://dev.to/theswarnadeep_",
+      "https://peerlist.io/unendless",
+      "https://unendless.hashnode.dev/",
+      ecosystemLinks.lustre.website,
     ],
   };
 
@@ -167,7 +177,7 @@ export default function FounderPage() {
 
         <ScrollReveal className="mt-8 max-w-2xl" delay={200}>
           <p className="text-base md:text-lg text-[var(--text-secondary)] leading-relaxed">
-            I'm the founder and systems architect behind UNENDLESS, a deep-tech holding company building experimental software and interactive computing systems. My work spans across Cynocyte (interactive AI platforms), Cynocyte Systems (infrastructure), and Revisit (student life management for Android). Based in India, I'm focused on building the next generation of digital products at the intersection of technology, design, and human experience.
+            I'm the founder and systems architect behind UNENDLESS Global, a deep-tech holding company based in Kolkata, India. My flagship products include Lustre (connectlustre.pages.dev — permanent table QR menus, WhatsApp ordering, loyalty rewards, and AI menu scanning for restaurants and cafés), Cynocyte (interactive AI platforms), Cynocyte Systems (infrastructure), and Revisit (AI-powered student life manager for Android).
           </p>
         </ScrollReveal>
       </section>
