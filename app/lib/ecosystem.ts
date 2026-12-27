@@ -130,6 +130,7 @@ export const footerDirectory: DirectorySection[] = [
     website: ecosystemLinks.lustre.website,
     links: [
       { label: "Website", href: ecosystemLinks.lustre.website },
+      { label: "Guides", href: `${ecosystemLinks.lustre.website}/guides` },
       { label: "Instagram", href: ecosystemLinks.lustre.instagram },
       { label: "Google Play", href: ecosystemLinks.lustre.playStore },
     ],

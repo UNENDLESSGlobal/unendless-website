@@ -1,37 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# UNENDLESS Global — Deep-Tech Incubator & Holding Company
 
-## Getting Started
+Official website for **UNENDLESS Global** ([unendless.pages.dev](https://unendless.pages.dev)), a holding company and deep-tech incubator founded by **[Swarnadeep Mukherjee](https://www.linkedin.com/in/swarnadeepmukherjee-unendless/)** ([@theswarnadeep_](https://www.instagram.com/theswarnadeep_/)) in India.
 
-First, run the development server:
+## Ecosystem Ventures
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### [Lustre](https://connectlustre.pages.dev)
+Android and web platform for restaurants, cafés, and local businesses to run permanent table QR menus, zero-commission WhatsApp ordering, loyalty points and birthday verification, built-in AI menu photo scanning (English, Hindi & Bengali), AI business insights, and public shop websites.
+- Website: https://connectlustre.pages.dev
+- Web App: https://connectlustre.pages.dev/app
+- Guides: https://connectlustre.pages.dev/guides
+- Google Play Beta (`dev.uselustre.lustre`): https://play.google.com/apps/testing/dev.uselustre.lustre
+- Instagram: [@connectlustre](https://www.instagram.com/connectlustre/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### [Cynocyte](https://cynocyte.vercel.app/)
+Interactive computing and browser-based AI platform.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### [Cynocyte Systems](https://cynocyte.vercel.app/systems)
+Infrastructure and systems engineering division.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### [Revisit](https://unendless.pages.dev/revisit)
+Student life manager for Android ([getrevisit.vercel.app](https://getrevisit.vercel.app)).
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# unendless-website
+## Links
+- **UNENDLESS Website:** https://unendless.pages.dev
+- **Founder Profile:** https://unendless.pages.dev/founder
+- **Instagram:** [@unendless.global](https://www.instagram.com/unendless.global/)
+- **LinkedIn:** https://www.linkedin.com/in/swarnadeepmukherjee-unendless/
