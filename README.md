@@ -26,3 +26,6 @@ Student life manager for Android ([getrevisit.vercel.app](https://getrevisit.ver
 - **Founder Profile:** https://unendless.pages.dev/founder
 - **Instagram:** [@unendless.global](https://www.instagram.com/unendless.global/)
 - **LinkedIn:** https://www.linkedin.com/in/swarnadeepmukherjee-unendless/
+- **Peerlist:** https://peerlist.io/unendless
+- **Hashnode:** https://unendless.hashnode.dev/
+- **DEV.to:** https://dev.to/unendless/how-i-built-lustre-zero-commission-qr-menus-whatsapp-ordering-ai-menu-scanning-for-local-cafes-2jnm
