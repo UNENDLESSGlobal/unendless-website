@@ -80,7 +80,7 @@ const ecosystemItems = [
   {
     title: "Revisit",
     description: "Student life manager for Android",
-    href: "https://getrevisit.vercel.app",
+    href: "https://revisitapp.pages.dev",
   },
 ];
 

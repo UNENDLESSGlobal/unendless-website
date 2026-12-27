@@ -80,13 +80,13 @@ export const ecosystemLinks = {
     instagramIndia: "https://www.instagram.com/cynocyteindia/",
     reddit: "https://www.reddit.com/user/cynocyte/",
     threads: "https://www.threads.net/@cynocyte",
-    website: "https://cynocyte.vercel.app/",
+    website: "https://cynocyte.pages.dev/",
     x: "https://x.com/cynocyte",
     youtube: "https://www.youtube.com/@cynocyte",
   },
   cynocyteSystems: {
     instagram: "https://www.instagram.com/cynocytesystems/",
-    website: "https://cynocyte.vercel.app/systems",
+    website: "https://cynocyte.pages.dev/systems",
   },
   founder: {
     instagram: "https://www.instagram.com/theswarnadeep_/",

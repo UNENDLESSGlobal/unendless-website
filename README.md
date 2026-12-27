@@ -12,14 +12,14 @@ Android and web platform for restaurants, cafés, and local businesses to run pe
 - Google Play Beta (`dev.uselustre.lustre`): https://play.google.com/apps/testing/dev.uselustre.lustre
 - Instagram: [@connectlustre](https://www.instagram.com/connectlustre/)
 
-### [Cynocyte](https://cynocyte.vercel.app/)
+### [Cynocyte](https://cynocyte.pages.dev/)
 Interactive computing and browser-based AI platform.
 
-### [Cynocyte Systems](https://cynocyte.vercel.app/systems)
+### [Cynocyte Systems](https://cynocyte.pages.dev/systems)
 Infrastructure and systems engineering division.
 
 ### [Revisit](https://unendless.pages.dev/revisit)
-Student life manager for Android ([getrevisit.vercel.app](https://getrevisit.vercel.app)).
+Student life manager for Android ([revisitapp.pages.dev](https://revisitapp.pages.dev)).
 
 ## Links
 - **UNENDLESS Website:** https://unendless.pages.dev

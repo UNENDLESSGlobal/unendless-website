@@ -21,17 +21,17 @@
 **Description**: Lustre is a product of UNENDLESS Global for restaurants, cafés, and local businesses offering permanent table QR menus, WhatsApp ordering, loyalty points and birthday verification, built-in AI menu photo scanning, AI business insights chatbot with charts, and public shop websites.
 
 ### Cynocyte
-**Website**: https://cynocyte.vercel.app/
+**Website**: https://cynocyte.pages.dev/
 **Type**: AI Computing Systems
 **Description**: An advanced AI computing platform focused on experimental software and interactive systems.
 
 ### Cynocyte Systems
-**Website**: https://cynocyte.vercel.app/systems
+**Website**: https://cynocyte.pages.dev/systems
 **Type**: Systems Architecture
 **Description**: Specialized systems engineering and infrastructure for deep-tech applications.
 
 ### Revisit
-**Website**: https://getrevisit.vercel.app
+**Website**: https://revisitapp.pages.dev
 **Page**: https://unendless.pages.dev/revisit
 **Type**: Mobile Application
 **Description**: Student Life Manager for Android — a comprehensive app for managing academic schedules, tasks, and learning with AI-powered features.

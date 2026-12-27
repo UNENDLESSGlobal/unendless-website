@@ -84,7 +84,7 @@ export default function RevisitPage() {
     "@type": ["SoftwareApplication", "MobileApplication"],
     "@id": `${siteUrl}/#revisit`,
     name: "Revisit",
-    url: "https://getrevisit.vercel.app",
+    url: "https://revisitapp.pages.dev",
     applicationCategory: "EducationApplication",
     applicationSubCategory: "Education",
     operatingSystem: "Android",
@@ -95,7 +95,7 @@ export default function RevisitPage() {
       "Student life manager with AI chat, Google Calendar sync, alarms, and study planning",
     creator: { "@id": `${siteUrl}/#organization` },
     author: { "@id": `${siteUrl}/#founder` },
-    downloadUrl: "https://getrevisit.vercel.app",
+    downloadUrl: "https://revisitapp.pages.dev",
     featureList: [...revisitFeatureList],
     offers: [
       {
@@ -220,7 +220,7 @@ export default function RevisitPage() {
               Get started for free on Android. Premium features available for ₹99.
             </p>
             <a
-              href="https://getrevisit.vercel.app"
+              href="https://revisitapp.pages.dev"
               target="_blank"
               rel="noopener noreferrer"
               className="button-primary inline-flex mt-4"
