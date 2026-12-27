@@ -178,6 +178,14 @@ export default function RootLayout({
                     Website
                   </a>
                   <a
+                    href={`${ecosystemLinks.lustre.website}/guides`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cyan)]"
+                  >
+                    Guides
+                  </a>
+                  <a
                     href={ecosystemLinks.lustre.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
